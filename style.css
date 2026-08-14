@@ -1,0 +1,94 @@
+* { box-sizing: border-box; }
+
+body {
+    font-family: -apple-system, "Segoe UI", Roboto, sans-serif;
+    background: #f4f6f8;
+    color: #222;
+    margin: 0;
+    padding: 0;
+}
+
+.topbar {
+    background: #0f172a;
+    color: #fff;
+    padding: 16px 32px;
+}
+
+.topbar h1 { margin: 0; font-size: 20px; }
+.topbar span { color: #94a3b8; font-size: 13px; }
+
+.container {
+    max-width: 1000px;
+    margin: 32px auto;
+    padding: 0 20px;
+}
+
+.card {
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+    padding: 24px;
+    margin-bottom: 24px;
+}
+
+table { width: 100%; border-collapse: collapse; }
+
+th, td {
+    text-align: left;
+    padding: 10px 12px;
+    border-bottom: 1px solid #e5e7eb;
+    font-size: 14px;
+}
+
+th {
+    color: #6b7280;
+    text-transform: uppercase;
+    font-size: 12px;
+    letter-spacing: 0.04em;
+}
+
+.btn {
+    display: inline-block;
+    padding: 8px 16px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.btn-primary { background: #16a34a; color: #fff; }
+.btn-edit { background: #f59e0b; color: #fff; }
+.btn-delete { background: #dc2626; color: #fff; }
+
+label {
+    display: block;
+    margin-top: 12px;
+    margin-bottom: 4px;
+    font-size: 14px;
+    color: #374151;
+}
+
+input[type=text], input[type=number], select {
+    width: 100%;
+    padding: 8px 10px;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.badge {
+    display: inline-block;
+    background: #ecfdf5;
+    color: #047857;
+    padding: 2px 8px;
+    border-radius: 999px;
+    font-size: 12px;
+}
+
+.nav-links a {
+    color: #93c5fd;
+    text-decoration: none;
+    margin-left: 16px;
+    font-size: 13px;
+}
